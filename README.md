@@ -16,11 +16,12 @@ Spoken languages: Spanish (native), English (B1+)
 | [appium-mobile-testing](https://github.com/danielcorrea96/appium-mobile-testing) | Android mobile testing with Screenplay layers, runs on an emulator in CI and on BrowserStack real devices | Java 21, Appium 4, Serenity BDD, Gradle 9 | [![CI](https://github.com/danielcorrea96/appium-mobile-testing/actions/workflows/ci.yml/badge.svg)](https://github.com/danielcorrea96/appium-mobile-testing/actions/workflows/ci.yml) | — |
 | [karate-api-testing](https://github.com/danielcorrea96/karate-api-testing) | REST and SOAP API testing with a self-made mock, JWT auth, JSON schema validation and parallel runs | Java 21, Karate 2.1, Gradle 9 | [![CI](https://github.com/danielcorrea96/karate-api-testing/actions/workflows/ci.yml/badge.svg)](https://github.com/danielcorrea96/karate-api-testing/actions/workflows/ci.yml) | — |
 | [selenium-csharp-testing](https://github.com/danielcorrea96/selenium-csharp-testing) | E2E web testing with BDD, clean Page Object Model and architecture tests | C# / .NET 10, Selenium 4, Reqnroll | [![CI](https://github.com/danielcorrea96/selenium-csharp-testing/actions/workflows/ci.yml/badge.svg)](https://github.com/danielcorrea96/selenium-csharp-testing/actions/workflows/ci.yml) | — |
+| [serenity-cucumber-testing](https://github.com/danielcorrea96/serenity-cucumber-testing) | BDD with Gherkin in Spanish and Screenplay for web (SauceDemo) and API (Restful-Booker), with architecture rules checked by ArchUnit | Java 21, Serenity BDD 5, Cucumber, Selenium, RestAssured, Gradle 9 | [![CI](https://github.com/danielcorrea96/serenity-cucumber-testing/actions/workflows/ci.yml/badge.svg)](https://github.com/danielcorrea96/serenity-cucumber-testing/actions/workflows/ci.yml) | — |
 
 ## Stack
 
-- **Web UI**: Playwright (Python and TypeScript), Selenium, Tricentis Tosca
-- **API**: Karate, Postman/Newman, Playwright request context
+- **Web UI**: Playwright (Python and TypeScript), Selenium, Serenity BDD + Cucumber, Tricentis Tosca
+- **API**: Karate, RestAssured, Postman/Newman, Playwright request context
 - **Mobile**: Appium, Serenity BDD, AWS Device Farm
 - **Performance**: JMeter
 - **Languages**: Java, Python, TypeScript, JavaScript
